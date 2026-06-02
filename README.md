@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Pranav Kedar 👋
 
-<!--
-**Pranavkedar87/Pranavkedar87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+## Currently Learning
+- Data Structures & Algorithms
+- MERN Stack
+- Git & GitHub
+- Docker
+- Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- C
+- C++
+- Java
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Git
+- Docker
+
+## Current Goals
+- Complete Operating System Lab Repository
+- Build MERN Projects
+- Learn Docker & Linux
+- Improve Problem Solving Skills
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/pranav-kedar-8b7a07327
+- Docker Hub: hub.docker.com/u/pranavkedar87
